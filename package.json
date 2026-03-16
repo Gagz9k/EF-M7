@@ -1,0 +1,16 @@
+{
+  "name": "proyecto-integrador-sprint1-sprint2",
+  "version": "1.0.0",
+  "description": "Sprint 1 visual + Sprint 2 capa de datos con Sequelize",
+  "main": "app.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "test:crud": "node test-crud.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.3"
+  }
+}

@@ -1,0 +1,33 @@
+body {
+  background: #f8f9fa;
+  color: #212529;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  background: linear-gradient(180deg, #fff8e7 0%, #ffffff 100%);
+}
+
+.hero h1 {
+  color: #212529;
+}
+
+.recipe-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.btn-primary {
+  border-radius: 0.75rem;
+}
